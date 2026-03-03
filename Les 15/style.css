@@ -1,0 +1,105 @@
+/* Algemene pagina-instellingen */
+body {
+    margin: 0;
+    background-color: #e6e6e6;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    background-color: #004466;
+    padding: 10px;
+}
+
+.menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+.menu li a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    background-color: #006699;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.menu li a:hover {
+    background-color: #0099cc;
+}
+
+/* Body-elementen */
+main {
+    background-color: white;
+    width: 70%;
+    margin: 20px auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Afbeelding */
+main img {
+    display: block;
+    margin-top: 20px;
+    max-width: 100%;
+}
+
+/* Tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table, th, td {
+    border: 1px solid #ccc;
+}
+
+th {
+    background-color: #006699;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    padding: 8px;
+}
+
+/* Contactformulier */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+}
+
+.contact-form button {
+    background-color: #006699;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: #0099cc;
+}
+
+/* Footer */
+footer {
+    background-color: #004466;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
